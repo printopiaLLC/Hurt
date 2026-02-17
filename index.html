@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printopia LLC</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#121212;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#1f1f1f;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.container{
+padding:40px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+width:260px;
+padding:15px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+button{
+background:#4facfe;
+border:none;
+color:white;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+input, textarea{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+footer{
+background:#121212;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Printopia LLC</h1>
+<p>Custom 3D Printed Creations</p>
+</header>
+
+<nav>
+<a href="#shop">Shop</a>
+<a href="#custom">Custom Order</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Bring Your Ideas To Life</h2>
+<p>High quality ready-made & custom 3D prints</p>
+</section>
+
+<div class="container" id="shop">
+<h2>Shop</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Custom Keychain</h3>
+<p>$5</p>
+<button onclick="orderItem('Custom Keychain')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Phone Stand</h3>
+<p>$10</p>
+<button onclick="orderItem('Phone Stand')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Desk Decor</h3>
+<p>$12</p>
+<button onclick="orderItem('Desk Decor')">Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="container" id="custom">
+<h2>Request Custom Print</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email or Instagram" required>
+<textarea placeholder="Describe what you want printed"></textarea>
+<button type="submit">Submit Request</button>
+</form>
+
+</div>
+
+<div class="container" id="contact">
+<h2>Contact</h2>
+<p>Message us on Instagram or email for bulk orders and questions.</p>
+</div>
+
+<footer>
+<p>© 2026 Printopia LLC</p>
+</footer>
+
+<script>
+function orderItem(item){
+alert("You selected: " + item + ". Add checkout later or connect messaging.");
+}
+</script>
+
+</body>
+</html>
